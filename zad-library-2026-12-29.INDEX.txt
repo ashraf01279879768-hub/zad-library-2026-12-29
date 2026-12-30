@@ -1,0 +1,17 @@
+مكتبة أكاديمية زاد — نسخة كاملة من كتب المكتبة الرقمية
+تاريخ النسخة: 2026-12-29 (توقيت القاهرة)
+المصدر: https://zadacademy.online/mawso3at/
+عدد الملفات: 214 · عدد الأجزاء: 8 · الحجم الكلي: 140387070 بايت
+الحد الأقصى لكل جزء: 20 MiB (20971520 بايت)
+
+part	files	bytes	sha256
+zad-library-2026-12-29.part01.zip	44	20950532	dd54eba6c36f4c236b3051d69ed668be7e341e5ee48569a2630bb01878eb79a5
+zad-library-2026-12-29.part02.zip	54	20827433	bbb281138d3250f24cea846d2ead2cfecc49aff800f5cb1182c9cb3728902547
+zad-library-2026-12-29.part03.zip	35	20832852	373b38da531a55168ec040fbfb7110a6a1b4fbae420ca0078dce1f18bc2adc63
+zad-library-2026-12-29.part04.zip	15	18543097	ac73c9d21834e0efa10f581361fb423688a4f9e0d5083b258a5f5030d4c85715
+zad-library-2026-12-29.part05.zip	5	19737172	8d8f644b88f2fac15fa5b1b3324a4508015df658bcf7e1207ead1e82891818f6
+zad-library-2026-12-29.part06.zip	36	17457777	c46d91b331afb73f4741b324e710e9372d25382fa14dc8733f250da5befefaa3
+zad-library-2026-12-29.part07.zip	24	18626253	f857c689776e591ac6ccd91e2a5fb968d7c57ab6cfc4646504a97712a88998b4
+zad-library-2026-12-29.part08.zip	1	3411954	f726a42b84020982ed91786f8c098e85dbb34b1e019eb0294a3ec039575c313b
+
+كل جزء يحتوي ملف partNN.SHA256SUMS.txt فيه بصمة كل ملف داخله وحجمه.
