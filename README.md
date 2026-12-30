@@ -76,9 +76,13 @@ The `zad-library-2026-12-29.INDEX.txt` file lists the parts with their sizes and
 
 حقوق النشر محفوظة للمؤلف. يُسمح بالقراءة والتحميل والنسخ والتوزيع كما هي دون تعديل مع نسبة العمل إلى مؤلفه ومصدره. لا يجوز بيعها ولا تعديلها ولا إعادة نشرها بصيغة منسوبة إلى غير مؤلفها دون إذن كتابي منه.
 
+هذه الشروط مطابقة لرخصة المشاع الإبداعي **CC BY-NC-ND 4.0** (نسبة العمل إلى المؤلف، غير تجاري، بلا اشتقاق): <https://creativecommons.org/licenses/by-nc-nd/4.0/>
+
 These books are authored and prepared by Sheikh Ashraf Saad Al-Basrati Al-Azhari and are published free to read and download at <https://zadacademy.online/mawso3at/>.
 
 Copyright remains with the author. You may read, download, copy and redistribute them unmodified, with attribution to the author and the source. You may not sell them, modify them, or republish them under another name without his written permission.
+
+These terms match the Creative Commons **CC BY-NC-ND 4.0** license (attribution, non-commercial, no derivatives): <https://creativecommons.org/licenses/by-nc-nd/4.0/>
 
 ---
 
